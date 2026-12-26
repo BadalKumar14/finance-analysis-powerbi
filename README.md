@@ -5,7 +5,7 @@ An interactive Power BI dashboard for analysing financial transactions and custo
 ## Report pages
 
 ### Overview Analysis
-![Overview](overview.png)
+![Overview](finance%20overview.png)
 
 - Key figures: total amount, total transactions, average transaction value, total fees and total tax
 - Monthly trend of total amount
@@ -13,7 +13,7 @@ An interactive Power BI dashboard for analysing financial transactions and custo
 - Summary table by transaction type
 
 ### Transactions
-![Transactions](transactions.png)
+![Transactions](transection%20overview.png)
 
 - Transaction-level detail with customer, type, status, state, amount, fees and tax
 
